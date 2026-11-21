@@ -16,7 +16,7 @@ Goal: two ESP32-LyraT-Mini boards talking voice over ESP-NOW. No phone, no PCB.
 # One-time install
 brew install cmake ninja dfu-util python@3.12 ccache
 mkdir -p ~/esp && cd ~/esp
-git clone --recursive --depth 1 -b v5.5.4 https://github.com/espressif/esp-idf.git
+git clone --recursive --depth 1 -b v6.1 https://github.com/espressif/esp-idf.git
 cd esp-idf && ./install.sh esp32
 
 # Each shell
