@@ -29,7 +29,7 @@ ESP-IDF (depend on host file I/O and stdio).
 
 esp-sr's precompiled `ns_process` for the original ESP32 LX6 calls
 `heap_caps_check_integrity_all` and crashes inside the heap walker —
-see CLAUDE.md "ESP-SR AFE doesn't work on the LX6" gotcha. The
+see AGENTS.md "ESP-SR AFE doesn't work on the LX6" gotcha. The
 cpuimage/WebRTC_NS path was identified in the 2026-06 deep-research
 pass as the cleanest source-tree alternative for the LX6.
 

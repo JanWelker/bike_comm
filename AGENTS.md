@@ -1,8 +1,7 @@
-# Working notes for Claude
+# Bike intercom
 
-Operational and stylistic conventions for this repo. The canonical
-design lives in `docs/`; this file is about how to collaborate on the
-code without re-relearning the same lessons every session.
+Start with [the architecture](docs/architecture.md). The design lives in
+`docs/`; this file covers build steps, bench findings and conventions.
 
 ## What this is
 
@@ -224,8 +223,7 @@ mesh_proto layout-size assertion has caught silent rot before.
   file when the wiring or constraints are surprising (see
   `audio_pipeline.c` for the model).
 - No emojis in source, docs, or commits. Plain text only.
-- No "Sena" or "Cardo" mentions anywhere in the repo. The plan agent's
-  scratch file uses them for context; that file lives outside the repo.
+- No "Sena" or "Cardo" mentions anywhere in the repo.
 
 ## Commits and pushes
 
@@ -236,9 +234,8 @@ mesh_proto layout-size assertion has caught silent rot before.
 - **Do not push without an explicit ask.** Likewise force-push,
   reset --hard, branch delete, or anything destructive — confirm first.
 - Commit message style: plain text, terse subject (under ~70 chars),
-  optional body paragraph for the *why*. No emojis. No
-  `Co-Authored-By: Claude ...` trailer. No "Generated with Claude
-  Code" line. See `git log` for the in-repo style.
+  optional body paragraph for the *why*. No emojis, AI co-author
+  trailers or "Generated with" lines. See `git log` for the in-repo style.
 - Never use `git rebase -i`, `git add -i`, or any `-i` interactive
   flag — they hang the non-interactive shell.
 
@@ -449,14 +446,12 @@ dir.
   2026; decision must be data-driven. 1 week bench harness when
   ready.
 
-## Auto-memory
+## Bench notes
 
-The user's auto-memory store at
-`~/.claude/projects/-Users-welker-Dev-wlkr-ch-bike-comm/memory/`
-already has entries for the LyraT-Mini mic routing, the recv-callback
-constraint, the audio_io stack size, and the mesh-audio TX-vs-beacon
-collision. Update those when the underlying fact changes (e.g. when
-we move beacon to a dedicated 9th slot, retire the asymmetry memory).
+Keep the hardware quirks and critical gotchas above current when the
+LyraT-Mini mic routing, recv callback, `audio_io` stack size or mesh
+beacon timing changes. Retire the slot 0 warning if the beacon moves to
+a dedicated slot.
 
 ## graphify
 

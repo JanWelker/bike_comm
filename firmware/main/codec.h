@@ -19,7 +19,7 @@
  *
  * Both backends pre-allocate everything in codec_init() — no malloc
  * in the hot encode/decode paths and none in the ESP-NOW recv path
- * (see CLAUDE.md "ESP-NOW recv callback cannot block or allocate").
+ * (see AGENTS.md "ESP-NOW recv callback cannot block or allocate").
  */
 
 #pragma once
