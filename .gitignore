@@ -31,5 +31,5 @@ venv/
 # graphify (knowledge-graph build output)
 graphify-out/
 
-# Claude Code project-local config and skill installs
+# Local settings and skill installs
 .claude/

@@ -242,7 +242,7 @@ void app_main(void)
      * pinned per the plan (audio on Core 1, radio + control on Core 0).
      *
      * Order matters: mesh_mac_start FIRST. The audio_io task takes 7 KB
-     * of internal DRAM for its stack (per the CLAUDE.md gotcha), and the
+     * of internal DRAM for its stack (per the AGENTS.md gotcha), and the
      * BT-Classic + bt_audio ring buffers have already eaten ~4 KB.
      * Spawning audio_pipeline first leaves the largest contiguous block
      * for mesh_tx_task too small, and mesh_mac_start aborts with

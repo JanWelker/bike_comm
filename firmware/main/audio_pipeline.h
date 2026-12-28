@@ -16,7 +16,7 @@
  *     loopback_task (Core 1, prio 22). The task is the whole hot path:
  *     mic read -> LC3 encode -> mesh_mac_queue_tx ->
  *     mesh_rx_drain_to_mixer -> mixer_pull -> speaker write. No
- *     intermediate queues, no separate AFE task — see CLAUDE.md for
+ *     intermediate queues, no separate AFE task — see AGENTS.md for
  *     why ESP-SR AFE doesn't fit on the LX6.
  */
 

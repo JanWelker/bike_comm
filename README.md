@@ -74,7 +74,7 @@ tools/       helper scripts (PSK gen, future log parser, future flash)
 - **v0.5** — 4-8 rider mesh + phone HFP/A2DP + noise suppression. The
   concrete backlog (NS via WebRTC_NS, mesh time-sync via the
   forward-only-slew algorithm from ESPNowMeshClock, optional Codec2
-  alt codec, BTstack-vs-Bluedroid bench eval) lives in `CLAUDE.md`
+  alt codec, BTstack-vs-Bluedroid bench eval) lives in `AGENTS.md`
   under "Open work."
 - **v1**  — Custom PCB on ESP32-S3 (PIE vector ops let us run the
   full ESP-SR AFE pipeline that can't fit on the LX6).

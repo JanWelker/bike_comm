@@ -1,7 +1,5 @@
 # Architecture
 
-Condensed from the planning doc. The full version lives at `~/.claude/plans/this-is-a-new-purring-storm.md` and will be folded in.
-
 ## Hardware path (single-chip)
 
 ```
@@ -14,7 +12,7 @@ INMP441 (I2S mic) --> ESP32 WROVER-E --> ES8388 (I2S codec) --> MAX98357A --> he
                        LiPo + TP4056 charge, USB-C, 3 buttons, RGB LED
 ```
 
-The single-radio coexistence between BT Classic and ESP-NOW is the central risk — see `firmware/main/coex.c` and the *Coexistence Strategy* section of the plan.
+The single-radio coexistence between BT Classic and ESP-NOW is the central risk — see `firmware/main/coex.c` and the [bench notes](../AGENTS.md#critical-gotchas-dont-relearn-these).
 
 ## Firmware layers
 

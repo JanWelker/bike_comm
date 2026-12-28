@@ -75,7 +75,7 @@ turned out to be broken; see below):
 **Process-only is ~1.5 ms per 10 ms frame**, but Process alone never
 updates the speech-probability model (`priorSpeechProb` only updates
 inside `AnalyzeCore`), which left the VAD gate stuck shut — see the
-2026-06-12 entry in CLAUDE.md "Open work". `WebRtcNs_Analyze` must
+2026-06-12 entry in AGENTS.md "Open work". `WebRtcNs_Analyze` must
 also run; every frame it costs ~2.6 ms extra (combined mean ~4.1 ms,
 max ~18 ms, pushing the speech-period tick to ~11.5 ms — over
 budget).
